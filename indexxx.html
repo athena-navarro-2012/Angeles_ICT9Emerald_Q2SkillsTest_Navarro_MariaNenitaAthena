@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Enrollment Form</title>
+
+<style>
+
+	.container1{
+		background-color: lightgrey;
+		border: solid darkgrey;
+        border-radius: 30px;
+        opacity: 75%;
+        height: 520px;
+    }
+
+	.container2{
+		text-align: left;
+	}
+
+    body {
+        background-image: url('Angeles.png');
+    }
+
+    h1{
+    	text-align: center;
+    }
+
+
+</style>
+</head>
+
+<body>
+
+    <img src="OBMC logo.png" alt="OBMC logo">
+	<h1>OBMC Student Enrollment Form</h1>
+
+	<div class="Enrollment">
+  	    <div class="container1">
+
+    <div class="Enrollment1">
+    	<div class="container2">
+
+
+        <form>
+
+        <h3>Student Information</h3>
+
+        <label for="fname"> First Name:</label>
+	    <input type="text" id="fname" name="fname" placeholder="Please Enter Your First Name">
+
+        <label for="lname"> Last Name: </label>
+	    <input type="text" id="lname" name="lname" placeholder="Please Enter Your Last Name">
+
+<br>
+<br>
+
+        Birth Date:
+        <input type="date">
+
+<br>
+<br>
+
+        <label for="selection"> Gender: </label>
+	    <select id="gender" name="Gender">
+		    <option value="Select"> Select.. </option>
+		    <option value="Female"> Female </option>
+		    <option value="Male"> Male </option>
+		    <option value="Other"> Other </option>
+	    </select>
+
+        <label for="selection"> Grade Level: </label>
+	    <select id="Level" name="Level">
+		    <option value="Select"> Select.. </option>
+		    <option value="CASA1"> Junior CASA</option>
+		    <option value="CASA2"> Junior Advanced CASA</option>
+		    <option value="CASA3"> Advanced CASA</option>
+		    <option value="Grade1"> Grade 1</option>
+		    <option value="Grade2"> Grade 2</option>
+		    <option value="Grade3"> Grade 3</option>
+		    <option value="Grade4"> Grade 4</option>
+		    <option value="Grade5"> Grade 5</option>
+		    <option value="Grade6"> Grade 6</option>
+		    <option value="Grade7"> Grade 7</option>
+		    <option value="Grade8"> Grade 8</option>
+		    <option value="Grade9"> Grade 9</option>
+		    <option value="Grade10"> Grade 10</option>
+		    <option value="Grade11"> Grade 11</option>
+		    <option value="Grade12"> Grade 12</option>
+	    </select>
+
+    <h3>Contact Details</h3>
+
+        <label for="fname"> Email Address:</label>
+	        <input type="text" id="ea" name="ea" placeholder="Please Enter Your Email">
+
+<br>
+<br>
+
+        <label for="fname"> Contact Number:</label>
+	        <input type="text" id="cn" name="cn" placeholder="Please Enter Your Number">
+
+    <h3>Other Information</h3>
+
+        <h4>Mode Of Learning:</h4>
+            <input type="radio" id="online" name="online" value="Online">
+	        <label for="online"> Online </label>
+<br>
+	    <input type="radio" id="face to face" name="face to face" value="face to face">
+	    <label for="face to face"> Face To Face </label>
+
+<br>
+<br>
+
+        <input type="checkbox" id="I Confirm That The Information Is True" name="I Confirm That The Information Is True" value="I Confirm That The Information Is True">
+	    <label for="I Confirm That The Information Is True"> I Confirm That The Information Is True </label>
+
+<br>
+<br>
+
+        <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
